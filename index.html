@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD System By JS</title>
+    <!-- main temp css file -->
+    <link rel="stylesheet" href="css/2nd.css" />
+    <!-- render all elemens normaly -->
+    <!-- font awesome library -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+      integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- google fonts -->
+  </head>
+
+  <body>
+    <div class="crude">
+      <div class="inputs">
+        <div class="head">
+          <h1>CRUD</h1>
+          <p>Product Mangement System</p>
+        </div>
+        <input type="text" placeholder="title" id="title" />
+        <div class="price-inputs">
+          <input
+            onkeyup="totalShow()"
+            type="number"
+            placeholder="price"
+            id="price"
+          />
+          <input
+            onkeyup="totalShow()"
+            type="number"
+            placeholder="taxes"
+            id="taxes"
+          />
+          <input
+            onkeyup="totalShow()"
+            type="number"
+            placeholder="ads"
+            id="ads"
+          />
+          <input
+            onkeyup="totalShow()"
+            type="number"
+            placeholder="discount"
+            id="discount"
+          />
+          <div class="total"></div>
+        </div>
+        <input type="number" placeholder="count" id="count" />
+        <input type="text" placeholder="category" id="category" />
+        <button id="creat">Creat</button>
+      </div>
+      <div class="searchSection">
+        <input
+          type="text"
+          onkeyup="searchon(this.value)"
+          placeholder="search"
+          id="search"
+        />
+        <div class="btnSearch">
+          <button id="shtitle">Search by Title</button>
+          <button id="shcategory">Search by Category</button>
+        </div>
+      </div>
+
+      <div class="read">
+        <button id="deletall">Delet All</button>
+        <table id="table">
+          <tr>
+            <th>id</th>
+            <th>title</th>
+            <th>price</th>
+            <th>taxes</th>
+            <th>ads</th>
+            <th>discount</th>
+            <th>total</th>
+            <th>category</th>
+            <th>update</th>
+            <th>delet</th>
+          </tr>
+          <tbody id="tbody"></tbody>
+          <tfoot>
+            <tr></tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+    <!-- js  -->
+    <script src="main.js"></script>
+  </body>
+</html>

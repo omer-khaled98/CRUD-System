@@ -1,0 +1,240 @@
+/* start variables */
+:root {
+  --main-colo: #10cab7;
+  --secondary-color: #2c4755;
+  --section-padding: 60px;
+  --section-background: #f6f6f6;
+  --main-duration: 0.5s;
+}
+/*end variables */
+/* Start Global Rules */
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  color: white;
+ padding: 0;
+ margin: 0;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body {
+  font-family: "Work Sans", sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  color: #222;
+  background-color: #333;
+}
+input::placeholder{
+  color: #c4b8b8;
+}
+
+.container {
+  padding-left: 0;
+  padding-right: 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+/* end Global Rules */
+/* ================
+      start component
+   ===================*/
+   .head p{
+    margin: 20px;
+
+   }
+.inputs{
+/* border: 2px solid red; */
+width: 100%;
+text-align: center;
+}
+
+input{
+  width: 80%;
+  border: none;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  background-color: #2c4755;
+  
+
+}
+.price-inputs {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+}
+.price-inputs .total{
+  
+  /* border: 2px solid red; */
+  margin: 5px;
+  border-radius: 5px;
+  text-align: center;
+  /* display: flex; */
+  padding-top: 7px;
+  align-items: center;
+  position: relative;
+  background-color: rgb(114, 12, 12);
+  padding-right: 10px;
+}
+.price-inputs .total::before{
+  content: "Total:";
+  font-weight: bold;
+  /* background-color: red; */
+  width: 2px;
+  height: 100%;
+  padding-right: 10px;
+  padding-left: 3px;
+
+}
+.price-inputs input{
+  width: 20%;
+  /* display: flex; */
+}
+
+.inputs #creat{
+  width: 80%;
+  color: white;
+  background-color: #830578;
+  border: none;
+  padding: 12px 0;
+  font-size: 20px;
+  border-radius: 5px;
+cursor: pointer;
+transition: 0.3s;
+margin: 5px 0;
+}
+input:focus{
+border: none;
+background-color: #498bac;
+  outline: none;
+}
+
+.inputs #creat:hover{
+    background-color: #e403d1;
+    
+}
+.searchSection{
+  width: 80%;
+  margin: 0 auto;
+  /* border: 2px solid red; */
+  /* align-items: center; */
+}
+.searchSection input{
+  width: 100%;
+  /* padding: ; */
+  margin: 0;
+  margin-top: 5px ;
+
+}
+.btnSearch{
+  /* border: 2px solid red; */
+  display: flex;
+  justify-content: center;
+}
+.btnSearch button{
+  width: 200px;
+    color: white;
+      background-color: #830578;
+      border: none;
+      padding: 12px 0;
+      /* font-size: 20px; */
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+}
+.btnSearch button:active{
+  font-size: 10px;
+}
+.btnSearch button:hover{
+      background-color: #e403d1;
+}
+.read{
+  width: 80%;
+  margin: 0 auto;
+  /* border: 2px solid red; */
+  text-align: center;
+}
+.read table{
+  width: 100%;
+  text-align: center;
+
+}
+th{
+    text-transform: capitalize;
+}
+th,td{
+  margin: 5px;
+  padding: 5px;
+  text-align: center;
+  /* border-left: 2px solid rgb(136, 64, 64); */
+  /* border-bottom: 2px solid rgb(39, 12, 12); */
+  border-radius: 30x;
+  /* text-transform: capitalize; */
+  /* color: #222; */
+  /* font-size: 15px; */
+  /* -webkit-text-stroke-width: px; */
+  /* -webkit-text-stroke-color: #222; */
+}
+
+.read button{
+      color: white;
+        background-color: #830578;
+        border: none;
+        padding: 10px ;
+
+        /* font-size: 20px; */
+        border-radius: 10px;
+        cursor: pointer;
+        /* margin: 10px; */
+        transition: 0.3s;
+}
+.read button:hover{
+      background-color: #e403d1;
+}
+.read #deletall{
+width: 80%;
+}
+
+#creat:disabled{
+    cursor: not-allowed;
+      background-color: #f394eb;
+      
+
+      
+}
+#creat:disabled:hover{
+      cursor: not-allowed;
+        background-color: #f394eb;
+}
+
+
+button:disabled:hover{
+  cursor: not-allowed;
+    background-color: #f394eb;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  background-color: #f394eb;
+}
+
+
